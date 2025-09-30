@@ -1,0 +1,249 @@
+@use "./variables.scss" as *;
+
+.graphsContainer {
+  border-radius: 20px;
+  background: rgba(115, 115, 115, 0.14);
+  backdrop-filter: blur(60px);
+}
+
+.verticalDetailBox {
+  border-radius: 20px;
+  // Remove fixed width to allow stretching
+  // width: 200px; 
+  width: 200px; // Optional: set minimum width
+  background: #2d3244;
+  backdrop-filter: blur(60px);
+  
+  // Make it a flex container to control internal layout
+  display: flex;
+  flex-direction: column;
+  height: 100%; // Take full available height
+
+  .header {
+    border-radius: 20px 20px 0px 0px;
+    background: #22262f;
+    padding: 20px;
+    // Prevent header from shrinking
+    flex-shrink: 0;
+    
+    .heading {
+      color: #fff;
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 100%; /* 20px */
+    }
+  }
+  
+  .records {
+    // Make records section flexible and scrollable
+    flex: 1; // Take remaining space
+    overflow-y: auto; // Enable vertical scrolling
+    padding: 20px; // Move padding here from P20 class if needed
+    
+    // Optional: Add custom scrollbar styling
+    &::-webkit-scrollbar {
+      width: 6px;
+    }
+    
+    &::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 3px;
+    }
+    
+    &::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.3);
+      border-radius: 3px;
+      
+      &:hover {
+        background: rgba(255, 255, 255, 0.5);
+      }
+    }
+  }
+  
+  .count {
+    color: #fff;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 140%; /* 28px */
+    margin-bottom: 5px;
+  }
+  
+  .text {
+    color: var(--Gray-Gray-400, #a0aec0);
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 100%; /* 20px */
+    width: 100%;
+  }
+}
+
+.verticalDetailBox2 {
+  border-radius: 20px;
+  .header {
+    border-radius: 20px 20px 0px 0px;
+    background: #22262f;
+    padding: 20px;
+    .heading {
+      color: #fff;
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 100%; /* 20px */
+    }
+  }
+  .auditTrail {
+    border-radius: 20px;
+  }
+}
+
+.graphsContainer {
+  .header {
+    border-radius: 20px 20px 0px 0px;
+    // background: #22262f;
+    padding: 20px;
+    padding-bottom: 0px;
+    .heading {
+      color: #fff;
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 100%; /* 20px */
+      .infoIcon {
+        font-size: 16px;
+        color: #1890ff;
+        position: relative; /* Ensure it aligns properly with text */
+        bottom: 2px; /* Fine-tune vertical alignment */
+      }
+    }
+  }
+}
+
+.topBoxesDashboard {
+  border-radius: 20px;
+  background: rgba(115, 115, 115, 0.14);
+  backdrop-filter: blur(60px);
+  min-height: 108px;
+  .topHeading {
+    color: var(--Gray-Gray-400, #a0aec0);
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 100%; /* 20px */
+  }
+  .count {
+    color: #fff;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 140%; /* 44.8px */
+    span:nth-child(2) {
+      color: var(--primary-green-500-success-color, #01b574);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 140%; /* 19.6px */
+    }
+  }
+}
+
+.svgLogoContainerBlue {
+  border-radius: 12px;
+  background: #0075ff;
+  box-shadow: 0px 3.5px 5.5px 0px rgba(0, 0, 0, 0.02);
+  height: 45px;
+  width: 45px;
+}
+
+.pieChartContent {
+  .pieChartwrapper {
+    min-width: 310px;
+  }
+}
+
+.legendColorIndicator {
+  border-radius: 50%;
+  height: 12px;
+  width: 12px;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.legendItemContent {
+  color: #fff;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.legendValue {
+  color: #fff;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+/* Enhanced tooltip styling */
+.ant-tooltip-inner.custom-pie-tooltip {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  padding: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 120px;
+  font-size: 12px;
+  color: #333;
+}
+
+.ant-tooltip-inner.custom-pie-tooltip-solid {
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  min-width: 120px;
+  font-size: 12px;
+  color: #374151;
+}
+
+.ant-tooltip-inner.custom-pie-tooltip-dark {
+  border: 1px solid rgba(75, 85, 99, 0.5);
+  border-radius: 4px;
+  padding: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  min-width: 120px;
+  font-size: 12px;
+  color: #f9fafb;
+}
+
+.tooltip-label {
+  margin: 0;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.ant-tooltip-inner.custom-pie-tooltip,
+.ant-tooltip-inner.custom-pie-tooltip-solid,
+.ant-tooltip-inner.custom-pie-tooltip-dark {
+  transition: all 0.2s ease;
+  transform: translateY(-2px);
+}
+
+.customTooltip {
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid #374151;
+  font-size: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.headerButton.ant-btn-primary{
+  color: rgb(234, 234, 234) !important;
+  border-radius: 20px;
+  background-color: #22262f !important;
+}

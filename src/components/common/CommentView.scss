@@ -1,0 +1,94 @@
+.identifierViewManagementComment {
+  display: flex;
+  flex-direction: column;
+  // background-color: #fff;
+
+  .commentItemMainContainer {
+    // display: flex;
+    // flex-direction: row;
+    // justify-content: space-between;
+    padding: 20px;
+    // align-items: flex-end;
+    margin-bottom: 20px;
+
+    .commentDescriptionContainer {
+      overflow-wrap: anywhere;
+
+      width: 80%;
+      p {
+        margin: 0px;
+      }
+    }
+
+    .commentDetailContainer {
+      // margin-bottom: 12px;
+      // display: flex;
+      // align-items: center;
+      // justify-content: center;
+      // flex-direction: row;
+      p {
+        margin: 0px;
+      }
+    }
+  }
+
+  .commentItemMainContainerWithFunctionality {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    .commentDescriptionContainer {
+      overflow-wrap: anywhere;
+
+      width: 80%;
+      p {
+        margin: 0px;
+      }
+    }
+
+    .commentDetailContainer {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: row;
+      p {
+        margin: 0px;
+      }
+    }
+  }
+}
+
+.identifierViewManagementInputComment {
+  display: flex;
+  flex-direction: row;
+  .ant-avatar {
+    width: 70px !important;
+    height: 40px !important;
+    img {
+      background-size: cover !important;
+      background-position: center !important;
+    }
+  }
+}
+.commentIcon {
+  // width: 50px !important;
+  // height: 50px !important;
+  margin: 8px;
+  // img{
+  //   width: 100%;
+  //   height: 100%;
+  // }
+}
+
+.commentItemTopContainer {
+  display: flex;
+  flex-flow: row;
+  justify-content: flex-end;
+}
+
+.commentUploadFileDiv {
+  display: flex;
+  flex-flow: column;
+}

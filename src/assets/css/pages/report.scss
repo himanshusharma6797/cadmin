@@ -1,0 +1,89 @@
+.customSelect {
+ .ant-select-selector,
+ .ant-picker {
+   background-color: #606785 !important;
+   color: white !important;
+   border: none !important;
+ }
+ .ant-select-arrow {
+   color: white !important;
+   font-weight: bold !important;
+ }
+ .ant-select-selection-placeholder {
+   color: white !important;
+   opacity: 1;
+ }
+}
+.customDatePicker {
+ position: fixed;
+ top: 30px;
+ right: 76px;
+ .ant-picker-input > input::placeholder {
+   color: white !important;
+   opacity: 1;
+ }
+}
+.ant-select-dropdown {
+ background-color: #2e313e !important;
+ color: white !important;
+ .ant-select-item {
+   color: white !important;
+&.ant-select-item-option-active {
+     background-color: #606785 !important;
+     color: #fff !important;
+   }
+&.ant-select-item-option-selected:not(.ant-select-item-option-disabled) {
+     background-color: #606785 !important;
+     color: #fff !important;
+   }
+ }
+}
+.sent-btn {
+ background-color: #267be3ff !important;
+ border-color: #267be3ff !important;
+ color: white !important;
+ display: flex;
+ height: 39px;
+ padding: 19px 15.386px;
+ margin: 10px;
+ justify-content: center;
+ align-items: center;
+ gap: 7.693px;
+&:hover {
+   background-color: #1a5bb8 !important;
+   border-color: #1a5bb8 !important;
+ }
+}
+.custom-modal {
+ .ant-modal {
+   top: 2000px !important;
+   margin-top: 10px;
+ }
+ .ant-modal-content {
+   background: #0d1d68;
+   border-radius: 8px;
+   overflow: hidden;
+ }
+ .ant-modal-header,
+ .ant-modal-footer,
+ .modal-title,
+ .ant-modal-title {
+   background: #fff;
+   border-bottom: none;
+   border-top: none;
+ }
+ .ant-modal-header {
+   background: transparent !important;
+   border-bottom: none !important;
+   box-shadow: none !important;
+   padding: 16px;
+ }
+ .ant-modal-title {
+   color: white !important;
+   background: transparent !important;
+ }
+ .ant-modal-footer {
+   background: transparent !important;
+   border-top: none !important;
+ }
+}

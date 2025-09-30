@@ -1,0 +1,145 @@
+// status component
+.awaiting-pending {
+  color: #815b22;
+  background: #fddaa5;
+  align-items: center;
+  text-align: center;
+  border-radius: 5px;
+  width: auto;
+}
+.awaiting-pending-admin {
+  width: auto;
+  border: 2px solid #ffbb00;
+  height: 30px;
+  border-radius: 16px;
+  border-width: 2px;
+  gap: 10px;
+  box-shadow: 0px 0px 4px 0px #00000040;
+  margin-top: -10px;
+  margin-bottom: -10px;
+}
+
+.rejected-admin {
+  width: auto;
+  border: 2px solid #e13c00;
+  height: 30px;
+  border-radius: 16px;
+  border-width: 2px;
+  gap: 10px;
+  box-shadow: 0px 0px 4px 0px #00000040;
+  margin-top: -10px;
+  margin-bottom: -10px;
+}
+.is-live {
+  width: auto;
+  border: 2px solid #e12d00;
+  height: 30px;
+  border-radius: 16px;
+  border-width: 2px;
+  gap: 10px;
+  box-shadow: 0px 0px 4px 0px #00000040;
+  margin-top: -10px;
+  margin-bottom: -10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out 0.1s,
+    color 0.3s ease-in-out 0.1s, transform 0.3s ease-in-out 0.1s,
+    box-shadow 0.3s ease-in-out 0.1s;
+  }
+  .is-live:hover {
+  background: #e12d00;
+  color: #fff;
+  box-shadow: 0px 0px 8px 4px #00000040;
+}
+
+.is-not-live {
+  width: auto;
+  border: 2px solid #0061e1;
+  height: 30px;
+  border-radius: 16px;
+  border-width: 2px;
+  gap: 10px;
+  box-shadow: 0px 0px 4px 0px #00000040;
+  margin-top: -10px;
+  margin-bottom: -10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out 0.1s,
+    color 0.3s ease-in-out 0.1s, transform 0.3s ease-in-out 0.1s,
+    box-shadow 0.3s ease-in-out 0.1s;
+}
+.is-not-live:hover {
+    background: #0061e1;
+    color: #fff;
+    box-shadow: 0px 0px 8px 4px #00000040;
+  }
+
+.active-approved {
+  color: #366841;
+  background: #afe7c8;
+  text-align: center;
+  border-radius: 5px;
+  width: auto;
+}
+.active-approved-admin {
+  width: auto;
+  border: 2px solid #2ccd00;
+  height: 30px;
+  border-radius: 16px;
+  border-width: 2px;
+  gap: 10px;
+  box-shadow: 0px 0px 4px 0px #00000040;
+  margin-top: -10px;
+  margin-bottom: -10px;
+}
+
+.inactive {
+  color: #0063da;
+  background-color: #d2e7ff;
+  align-items: center;
+  text-align: center;
+  border-radius: 5px;
+  width: auto;
+}
+
+.invalidate {
+  color: #8f3131;
+  background: #ffdada;
+  text-align: center;
+  border-radius: 5px;
+  width: auto;
+}
+
+.default {
+  align-items: center;
+  text-align: center;
+  border-radius: 5px;
+  width: auto;
+}
+
+.new-stage {
+  width: 10px;
+  height: 10px;
+  background: #14ba6d;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+.upcoming-stage {
+  width: 10px;
+  height: 10px;
+  background: #0081f1;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+.pending-stage {
+  width: 10px;
+  height: 10px;
+  background: #ffe000;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+.etf-stage {
+  width: 10px;
+  height: 10px;
+  background: #dd3501;
+  border-radius: 50%;
+  margin-right: 10px;
+}
